@@ -1,24 +1,165 @@
-First, install the node packages:
+# 🎵 DMPR Technical Assessment
 
-- npm i
+> **Decent Music PR - Spotify Integration Challenge**
 
-Then, run the server:
+A Next.js application showcasing Spotify API integration with artist search, detailed artist pages, and music preview functionality. Built with modern React, TypeScript, and Tailwind CSS.
 
-- npm run dev
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features
 
-#The task!
+- 🔍 **Artist Search**: Search for artists using Spotify's Web API
+- 👤 **Artist Profiles**: Detailed artist pages with top tracks
+- 🎧 **Music Preview**: Audio preview of tracks (bonus feature)
+- 🎨 **Modern UI**: Styled with Tailwind CSS
+- ⚡ **Fast Performance**: Built on Next.js 16 with React 19
 
-https://developer.spotify.com/documentation/web-api
-- you will have to log in or create a spotify account.
+---
 
-Using the link to the spotify documentation above.
-- Modify the search page.tsx to return a list of results artists results from spotify
-- When an item in that list is clicked, I want to be redirected to a new dynamic route 'artists/[id]... the [id] will be the spotify id of the artist.
-- this new artist/[id] page will display the artist name, a link to their spotify page and a list of their top 5 tracks. 
-- style the pages however you want, but no styling is unacceptable. Tailwind css is packaged into this project.
+## 🚀 Getting Started
 
-Bonus:
-- show a music player that allows playing/previewing of the artist top track.
+### Prerequisites
 
+- Node.js 18+ installed
+- Spotify Developer Account (for API access)
+- npm or yarn package manager
+
+### Installation
+
+1. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+2. **Set up Spotify API credentials**
+
+   - Visit [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
+   - Create a new app and get your Client ID & Client Secret
+   - Configure environment variables (see Environment Setup below)
+
+3. **Start the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser**
+
+   Navigate to [http://localhost:3000](http://localhost:3000) to see the application.
+
+---
+
+## 🔧 Environment Setup
+
+Create a `.env.local` file in the root directory:
+
+```env
+SPOTIFY_CLIENT_ID=your_spotify_client_id
+SPOTIFY_CLIENT_SECRET=your_spotify_client_secret
+```
+
+---
+
+## 📋 Technical Requirements
+
+### Core Features ✅
+
+- [x] **Search Implementation**: Modify search page to return Spotify artist results
+- [x] **Dynamic Routing**: Artist detail pages at `/artists/[id]` route
+- [x] **Artist Details**: Display artist name, Spotify link, and top 5 tracks
+- [x] **Styling**: Professional UI design with Tailwind CSS
+
+### Bonus Features 🎯
+
+- [x] **Music Player**: Preview/play artist's top track
+- [x] **Loading States**: Enhanced UX with loading indicators
+
+---
+
+## 🛠 Tech Stack
+
+| Technology          | Purpose         | Version |
+| ------------------- | --------------- | ------- |
+| **Next.js**         | React Framework | 16.1.1  |
+| **React**           | UI Library      | 19.2.3  |
+| **TypeScript**      | Type Safety     | ^5      |
+| **Tailwind CSS**    | Styling         | ^4      |
+| **Spotify Web API** | Music Data      | v1      |
+
+---
+
+## 📱 API Integration
+
+### Spotify Web API Endpoints Used
+
+- **Search Artists**: `GET /search?type=artist`
+- **Get Artist**: `GET /artists/{id}`
+- **Get Artist's Top Tracks**: `GET /artists/{id}/top-tracks`
+
+### Authentication Flow
+
+This application uses the **Client Credentials** flow for server-side API requests.
+
+---
+
+## 🎨 Design Philosophy
+
+Inspired by **decentmusicpr.com** aesthetic:
+
+- **Bold Typography**: Large, impactful text hierarchy
+- **Dark Theme**: Professional black background with white text
+- **Minimal Interface**: Clean, distraction-free design
+- **Focus on Content**: Music and artists take center stage
+
+---
+
+## 📝 Available Scripts
+
+```bash
+# Development
+npm run dev          # Start development server
+
+# Production
+npm run build        # Build for production
+npm run start        # Start production server
+
+# Code Quality
+npm run lint         # Run ESLint
+```
+
+---
+
+## 📁 Project Structure
+
+```
+dmpr-technical/
+├── app/
+│   ├── artists/
+│   │   └── [id]/
+│   │       └── page.tsx     # Artist detail page
+│   ├── search/
+│   │   └── page.tsx         # Search results page
+│   ├── layout.tsx           # Root layout
+│   ├── page.tsx            # Homepage
+│   └── globals.css         # Global styles
+├── public/                  # Static assets
+├── components/             # Reusable components
+└── lib/                   # Utilities and API helpers
+```
+
+---
+
+## 📄 License
+
+This project is part of a technical assessment for **Decent Music PR**.
+
+---
+
+<div align="center">
+
+**Built with ❤️ for DMPR Technical Assessment**
+
+[🔗 Spotify Developer Documentation](https://developer.spotify.com/documentation/web-api) | [🎵 Decent Music PR](https://decentmusicpr.com)
+
+</div>
